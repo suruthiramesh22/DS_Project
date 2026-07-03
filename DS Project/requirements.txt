@@ -1,0 +1,11 @@
+Flask
+pandas
+numpy
+scikit-learn
+joblib
+python-docx
+PyPDF2
+matplotlib
+docx2txt
+pdfplumber
+python-dotenv

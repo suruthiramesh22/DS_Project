@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Legal Contract Risk Analysis</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div style="text-align:center; margin-bottom:30px;">
+
+        <h1>⚖️ AI Legal Contract Risk Analysis System</h1>
+
+        <p style="color:#555;font-size:18px;margin-top:10px;">
+
+            Upload your legal contract or paste the contract text below.
+            Our AI system will analyze the document, detect important legal
+            clauses, predict the contract risk, generate an AI summary,
+            provide legal suggestions, and create a downloadable report.
+
+        </p>
+
+    </div>
+
+
+    <form action="/analyze"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <!-- Upload Section -->
+
+        <div class="upload-box">
+
+            <h2>📄 Upload Contract Document</h2>
+
+            <p>
+
+                Supported Files:
+                <b>.pdf</b>,
+                <b>.docx</b>,
+                <b>.txt</b>
+
+            </p>
+
+            <input
+                type="file"
+                name="contract_file"
+                accept=".pdf,.docx,.txt">
+
+        </div>
+
+
+        <!-- OR -->
+
+        <div style="text-align:center;margin:30px 0;">
+
+            <h2 style="color:#1b4f9c;">OR</h2>
+
+        </div>
+
+
+        <!-- Manual Text -->
+
+        <div class="card">
+
+            <h2>📝 Paste Contract Text</h2>
+
+            <p>
+
+                If you don't have a contract file,
+                paste your contract content below.
+
+            </p>
+
+            <textarea
+
+                name="contract_text"
+
+                placeholder="Paste your legal contract text here...">
+
+            </textarea>
+
+        </div>
+
+
+        <!-- Features -->
+
+        <div class="card">
+
+            <h2>✨ AI Features Included</h2>
+
+            <ul style="text-align:left;line-height:35px;font-size:18px;">
+
+                <li>🤖 Machine Learning Risk Prediction</li>
+
+                <li>📑 Legal Clause Detection</li>
+
+                <li>⚠️ Risk Verification</li>
+
+                <li>📊 Risk Score Calculation</li>
+
+                <li>📈 Risk Analysis Chart</li>
+
+                <li>🧠 AI Contract Summary (SLM)</li>
+
+                <li>💡 Generative AI Legal Advice</li>
+
+                <li>📄 Downloadable Word Report</li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- Button -->
+
+        <div style="text-align:center;">
+
+            <button type="submit">
+
+                🔍 Analyze Contract
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    <div class="footer">
+
+        <hr style="margin:35px 0;">
+
+        <p>
+
+            AI Legal Contract Analysis & Risk Mitigation System
+
+        </p>
+
+        <p>
+
+            Final Year AI/ML Project
+
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
